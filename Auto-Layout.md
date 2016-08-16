@@ -1,1 +1,1 @@
-# Auto Layout
+You can use define `NSContraints` in your markdown and OculusReparo will create the constraints when you initially layout your view.
