@@ -173,13 +173,116 @@ button {
 }
 ````
 
-####`font-size`
-####`font-weight`
-####`image-bundle`
-####`tint-color`
-####`image-edge-insets`
-####`title`
-####`title-color`
-####`title-edge-insets`
-####`text-alignment`
-####`on-touch`
+###`font-size`
+
+Sets the font size to use for the button title
+
+|             | Value     |
+| :---        | :---      |
+| Type        | Float     |
+| Required    | No        |
+| Default     | `17`      |
+
+
+
+###`font-weight`
+
+Sets the font weight to use for the button title
+
+|              | Value                                                                             |
+| :---         | :---                                                                              |
+| Type         | Font Weight                                                                       |
+| Required     | No                                                                                |
+| Default      | `regular`                                                                         |
+| Valid values | `ultra-light`, `thin`, `light`, `regular`, `medium`, `semi-bold`, `bold`, `heavy` |
+
+
+
+###`image-bundle`
+
+Sets the `UIImage` to load from the main bundle for the button image.
+
+|             | Value     |
+| :---        | :---      |
+| Type        | String    |
+| Required    | No        |
+
+
+
+###`tint-color`
+
+Sets the tint color for the button image.  If this value is set, then the image is rendered as a template.
+
+|             | Value     |
+| :---        | :---      |
+| Type        | Hex Color |
+| Required    | No        |
+
+
+
+###`image-edge-insets`
+
+Sets the insets for the image.
+
+|             | Value          |
+| :---        | :---           |
+| Type        | `UIEdgeInsets` |
+| Required    | No             |
+| Default     | `0 0 0 0`      |
+
+
+
+###`title`
+
+Sets the title text for the button.
+
+|             | Value     |
+| :---        | :---      |
+| Type        | String    |
+| Required    | No        |
+
+
+
+###`title-color`
+
+Sets the text color for the button title.
+
+|             | Value     |
+| :---        | :---      |
+| Type        | Hex Color |
+| Required    | No        |
+
+
+
+###`title-edge-insets`
+
+Sets the text color for the button title.
+
+|             | Value     |
+| :---        | :---      |
+| Type        | Hex Color |
+| Required    | No        |
+
+
+
+###`text-alignment`
+
+Sets the text alignment of the button title.
+
+|              | Value                                             |
+| :---         | :---                                              |
+| Type         | 'NSTextAlignment'                                 |
+| Required     | No                                                |
+| Default      | `center`                                          |
+| Valid values | `left`, `center`, `right`, `justified`, `natural` |
+
+
+
+###`on-touch`
+
+Sets the Objective C selector to call when the button is touched.
+
+|             | Value     |
+| :---        | :---      |
+| Type        | String    |
+| Required    | No        |
