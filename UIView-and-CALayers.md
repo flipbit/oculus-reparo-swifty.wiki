@@ -49,39 +49,51 @@ The id field assigns an id to the view.  The id is used to:
 * Allows the view to be accessed from code (via the `layout.find("id")` method)
 * Anchor to other elements if using Autolayout
 
-The id property is optional.
+| Type       | String |
+| Required   | No     |
 
 ####`accessibility-identifier`
 
 Sets the view's [Accessiblity Identifier](https://developer.apple.com/reference/uikit/uiaccessibilityidentification/1623132-accessibilityidentifier) string.
 
-This property is optional.
+| Type       | String |
+| Required   | No     |
 
 ####`background-color`
 
 A hex-string definining the view's background color.  By default the background will be transparent.
 
+| Type       | Hex Color |
+| Required   | No        |
+
 ####`border-color`
 
 A hex-string definining the view's border color.  By default the background will be black.
 
+| Type       | Hex Color |
+| Required   | No        |
+
 ####`border-width`
 
-A float valye definining the view's border width in points.
+A float valye definining the view's border width in points.  By default the border will be 0 width (invisible).
 
-By default the border width is 0 (hidden).
+| Type       | Hex Color |
+| Required   | No        |
 
 ####`corner-radius`
 
-A float value defining the views corner radius.  A corner radius of half the width will produce a circle.
+A float value defining the views corner radius.  A corner radius of half the width will produce a circle. By default, the radius is 0 (square corners).
 
-By default the corner radius is 0 (square corners).
+| Type       | Float     |
+| Required   | No        |
 
 ####`opacity`
 
 A float between 0 (transparent) and 1 (opaque) to define the view's opacity.  This value will apply to all subviews.
 
-By default the opacity is 1 (opaque).
+| Type       | Float     |
+| Required   | No        |
+| Default    | `1`       |
 
 ####`clips-to-bounds`
 
