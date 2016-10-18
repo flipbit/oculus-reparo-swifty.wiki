@@ -49,6 +49,7 @@ The id field assigns an id to the view.  The id is used to:
 * Allows the view to be accessed from code (via the `layout.find("id")` method)
 * Anchor to other elements if using Autolayout
 
+| ---------- | ------ |
 | Type       | String |
 | Required   | No     |
 
@@ -56,6 +57,8 @@ The id field assigns an id to the view.  The id is used to:
 
 Sets the view's [Accessiblity Identifier](https://developer.apple.com/reference/uikit/uiaccessibilityidentification/1623132-accessibilityidentifier) string.
 
+|            |        |
+| ---------- | ------ |
 | Type       | String |
 | Required   | No     |
 
