@@ -49,9 +49,11 @@ The id field assigns an id to the view.  The id is used to:
 * Allows the view to be accessed from code (via the `layout.find("id")` method)
 * Anchor to other elements if using Autolayout
 
-| ---------- | ------ |
-| Type       | String |
-| Required   | No     |
+| Restriction | Value  |
+| :---        | :---   |
+| Type        | String |
+| Required    | No     |
+| Default     | Empty  |
 
 ####`accessibility-identifier`
 
