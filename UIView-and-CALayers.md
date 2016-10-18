@@ -3,6 +3,7 @@ Oculus Reparo can create and configure UIView and CALayer objects from configura
 ###UIView Elements
 
 - [UIView](#uiview)
+- [UIButton](#uibutton)
 
 ###CALayer Elements
 
@@ -104,4 +105,35 @@ By default this value is true.
 
 An integer value determining the view's z-position (stacking order).  Views with higher values appear over ones with lower values.  This value only effects views at the same level in the view hierarchy - views higher up the in hierarchy will appear over those lower down.
 
-By default this value is 0.
+##UIButton
+
+Creates a `UIButton` in the view hierarchy.
+
+````sass
+button {
+    font-size: 17;
+    font-weight: normal;
+
+    image-bundle: Checkmark;
+    tint-color: #f00;
+    image-edge-insets: 5 5 5 5;
+
+    title: "Click Me";
+    title-color: #f00;
+    title-edge-insets: 5 5 5 5;
+    text-alignment: center;
+
+    on-touch: MethodName;
+}
+````
+
+####`font-size`
+####`font-weight`
+####`image-bundle`
+####`tint-color`
+####`image-edge-insets`
+####`title`
+####`title-color`
+####`title-edge-insets`
+####`text-alignment`
+####`on-touch`
