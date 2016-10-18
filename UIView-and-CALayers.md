@@ -2,7 +2,7 @@ Oculus Reparo can create and configure UIView and CALayer objects from configura
 
 ###UIView Elements
 
-- UIView
+- [UIView](#uiview)
 
 ###CALayer Elements
 
@@ -36,11 +36,11 @@ view {
 
 ###Properties
 
-####Position
+####`position`
 
 The `position` block defines the views position within the parent `UIView`.  See positioning and Auto-layout.
 
-####Id
+####`id`
 
 The id field assigns an id to the view.  The id is used to:
 
@@ -48,10 +48,9 @@ The id field assigns an id to the view.  The id is used to:
 * Allows the view to be accessed from code (via the `layout.find("id")` method)
 * Anchor to other elements if using Autolayout
 
-
 The id property is optional.
 
-####Accessibility Identifier
+####`accessibility-identifier`
 
 Sets the view's [Accessiblity Identifier](https://developer.apple.com/reference/uikit/uiaccessibilityidentification/1623132-accessibilityidentifier) string.
 
@@ -61,47 +60,47 @@ This property is optional.
 
 A hex-string definining the view's background color.  By default the background will be transparent.
 
-####Border Color
+####`border-color`
 
 A hex-string definining the view's border color.  By default the background will be black.
 
-####Border Width
+####`border-width`
 
 A float valye definining the view's border width in points.
 
 By default the border width is 0 (hidden).
 
-#####Corner Radius
+####`corner-radius`
 
 A float value defining the views corner radius.  A corner radius of half the width will produce a circle.
 
 By default the corner radius is 0 (square corners).
 
-####Opacity
+####`opacity`
 
 A float between 0 (transparent) and 1 (opaque) to define the view's opacity.  This value will apply to all subviews.
 
 By default the opacity is 1 (opaque).
 
-####Clips to bounds
+####`clips-to-bounds`
 
 Determines whether the view will draw subviews outside of it's frame.
 
 By default this value is false (will draw subviews outside of it's frame).
 
-####Hidden
+####`hidden`
 
 Determines if the view is hidden.
 
 By default this value is false (the view is visible).
 
-####User Interaction Enabled
+####`user-interaction-enabled`
 
 Determines if the user can interact with the view.
 
 By default this value is true.
 
-####Z-Position
+####`z-position`
 
 An integer value determining the view's z-position (stacking order).  Views with higher values appear over ones with lower values.  This value only effects views at the same level in the view hierarchy - views higher up the in hierarchy will appear over those lower down.
 
