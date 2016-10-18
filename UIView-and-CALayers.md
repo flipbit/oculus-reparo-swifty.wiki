@@ -49,7 +49,7 @@ The id field assigns an id to the view.  The id is used to:
 * Allows the view to be accessed from code (via the `layout.find("id")` method)
 * Anchor to other elements if using Autolayout
 
-| Restriction | Value  |
+|             | Value  |
 | :---        | :---   |
 | Type        | String |
 | Required    | No     |
@@ -59,68 +59,97 @@ The id field assigns an id to the view.  The id is used to:
 
 Sets the view's [Accessiblity Identifier](https://developer.apple.com/reference/uikit/uiaccessibilityidentification/1623132-accessibilityidentifier) string.
 
-|            |        |
-| ---------- | ------ |
-| Type       | String |
-| Required   | No     |
+|             | Value  |
+| :---        | :---   |
+| Type        | String |
+| Required    | No     |
 
 ####`background-color`
 
 A hex-string definining the view's background color.  By default the background will be transparent.
 
-| Type       | Hex Color |
-| Required   | No        |
+|             | Value     |
+| :---        | :---      |
+| Type        | Hex Color |
+| Required    | No        |
 
 ####`border-color`
 
 A hex-string definining the view's border color.  By default the background will be black.
 
-| Type       | Hex Color |
-| Required   | No        |
+|             | Value     |
+| :---        | :---      |
+| Type        | Hex Color |
+| Required    | No        |
 
 ####`border-width`
 
 A float valye definining the view's border width in points.  By default the border will be 0 width (invisible).
 
-| Type       | Hex Color |
-| Required   | No        |
+|             | Value     |
+| :---        | :---      |
+| Type        | Hex Color |
+| Required    | No        |
 
 ####`corner-radius`
 
 A float value defining the views corner radius.  A corner radius of half the width will produce a circle. By default, the radius is 0 (square corners).
 
-| Type       | Float     |
-| Required   | No        |
+|             | Value     |
+| :---        | :---      |
+| Type        | Float     |
+| Required    | No        |
 
 ####`opacity`
 
 A float between 0 (transparent) and 1 (opaque) to define the view's opacity.  This value will apply to all subviews.
 
-| Type       | Float     |
-| Required   | No        |
-| Default    | `1`       |
+|             | Value     |
+| :---        | :---      |
+| Type        | Float     |
+| Required    | No        |
+| Default     | `1`       |
 
 ####`clips-to-bounds`
 
 Determines whether the view will draw subviews outside of it's frame.
 
-By default this value is false (will draw subviews outside of it's frame).
+|             | Value     |
+| :---        | :---      |
+| Type        | Boolean   |
+| Required    | No        |
+| Default     | `false`   |
+
 
 ####`hidden`
 
 Determines if the view is hidden.
 
-By default this value is false (the view is visible).
+|             | Value     |
+| :---        | :---      |
+| Type        | Boolean   |
+| Required    | No        |
+| Default     | `false`   |
 
 ####`user-interaction-enabled`
 
 Determines if the user can interact with the view.
 
-By default this value is true.
+|             | Value     |
+| :---        | :---      |
+| Type        | Boolean   |
+| Required    | No        |
+| Default     | `false`   |
 
 ####`z-position`
 
 An integer value determining the view's z-position (stacking order).  Views with higher values appear over ones with lower values.  This value only effects views at the same level in the view hierarchy - views higher up the in hierarchy will appear over those lower down.
+
+|             | Value     |
+| :---        | :---      |
+| Type        | Integer   |
+| Required    | No        |
+| Default     | `0`       |
 
 ##UIButton
 
