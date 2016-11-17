@@ -1,1 +1,47 @@
-Documentation Underconstruction
+Oculus Reparo uses a simple markup format to create view hierarchies in UIKit.
+
+##Basics
+
+Files are comprised of lines and sections.  Lines can contain a key, value and optionally a set of directives.
+
+````sass
+/* Comments in blocks */
+text: "Hello World";
+
+
+/* Dynamically set the font size */
+font-size: 17			@if device-type:ipad;		// if iPad...
+font-size: 15			@if !device-type:ipad;		// ...if not an iPad
+````
+
+Sections contain lines and other sections.  This allows you to build up a view hierarchy.
+
+````sass
+button {
+	position {
+		height: 100;
+		width: 100;
+	}
+
+	snap-left: 20;			// Auto-layout constraints
+	snap-top: 20;
+
+	title: Sign In;
+	title-color: #f00;
+
+	image {
+		position {
+			height: 44;
+			width: 44;			
+		}
+
+		center-x;
+		center-y: 50;
+
+		image-bundle: "SignIn@2x";
+		tint-color: #f00;
+
+		!user-interaction-enabled;
+	}
+}
+````
