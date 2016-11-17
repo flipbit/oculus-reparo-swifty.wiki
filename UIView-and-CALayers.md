@@ -3,11 +3,18 @@ Oculus Reparo can create and configure UIView and CALayer objects from configura
 ###UIView Elements
 
 - [UIView](#uiview)
+- [UIActivityIndicator](#uiactivityindicator)
 - [UIButton](#uibutton)
+- [UIImageView](#uiimageview)
+- [UILabel](#uilabel)
+- [UIScrollView](#uiscrollview)
+- [UISlider](#uislider)
+- [UITableView](#uitableview)
+- [UITextField](#uitextfield)
 
 ###CALayer Elements
 
-- CALayer
+- [CALayer](#calayer)
 
 Additional and custom UIView and CALayer objects can be defined through extension points.
 
@@ -35,121 +42,15 @@ view {
 }
 ````
 
-###Properties
+##UIActivityIndicator
 
-####`position`
+Creates a `UIActivityIndicator` in the view hierarchy.
 
-The `position` block defines the views position within the parent `UIView`.  See positioning and Auto-layout.
-
-####`id`
-
-The id field assigns an id to the view.  The id is used to:
-
-* Auto-maps the view onto a model (if the model inherits from `NSObject`)
-* Allows the view to be accessed from code (via the `layout.find("id")` method)
-* Anchor to other elements if using Autolayout
-
-|             | Value  |
-| :---        | :---   |
-| Type        | String |
-| Required    | No     |
-| Default     | Empty  |
-
-####`accessibility-identifier`
-
-Sets the view's [Accessiblity Identifier](https://developer.apple.com/reference/uikit/uiaccessibilityidentification/1623132-accessibilityidentifier) string.
-
-|             | Value  |
-| :---        | :---   |
-| Type        | String |
-| Required    | No     |
-
-####`background-color`
-
-A hex-string definining the view's background color.  By default the background will be transparent.
-
-|             | Value     |
-| :---        | :---      |
-| Type        | Hex Color |
-| Required    | No        |
-
-####`border-color`
-
-A hex-string definining the view's border color.  By default the background will be black.
-
-|             | Value     |
-| :---        | :---      |
-| Type        | Hex Color |
-| Required    | No        |
-
-####`border-width`
-
-A float valye definining the view's border width in points.  By default the border will be 0 width (invisible).
-
-|             | Value     |
-| :---        | :---      |
-| Type        | Hex Color |
-| Required    | No        |
-
-####`corner-radius`
-
-A float value defining the views corner radius.  A corner radius of half the width will produce a circle. By default, the radius is 0 (square corners).
-
-|             | Value     |
-| :---        | :---      |
-| Type        | Float     |
-| Required    | No        |
-
-####`opacity`
-
-A float between 0 (transparent) and 1 (opaque) to define the view's opacity.  This value will apply to all subviews.
-
-|             | Value     |
-| :---        | :---      |
-| Type        | Float     |
-| Required    | No        |
-| Default     | `1`       |
-
-####`clips-to-bounds`
-
-Determines whether the view will draw subviews outside of it's frame.
-
-|             | Value     |
-| :---        | :---      |
-| Type        | Boolean   |
-| Required    | No        |
-| Default     | `false`   |
-
-
-####`hidden`
-
-Determines if the view is hidden.
-
-|             | Value     |
-| :---        | :---      |
-| Type        | Boolean   |
-| Required    | No        |
-| Default     | `false`   |
-
-####`user-interaction-enabled`
-
-Determines if the user can interact with the view.
-
-|             | Value     |
-| :---        | :---      |
-| Type        | Boolean   |
-| Required    | No        |
-| Default     | `false`   |
-
-####`z-position`
-
-An integer value determining the view's z-position (stacking order).  Views with higher values appear over ones with lower values.  This value only effects views at the same level in the view hierarchy - views higher up the in hierarchy will appear over those lower down.
-
-|             | Value     |
-| :---        | :---      |
-| Type        | Integer   |
-| Required    | No        |
-| Default     | `0`       |
+````sass
+spinner {
+    color: #fff;
+}
+````
 
 ##UIButton
 
@@ -173,116 +74,96 @@ button {
 }
 ````
 
-###`font-size`
+##UIImageView
 
-Sets the font size to use for the button title
+Creates a `UIImageView` in the view hierarchy.
 
-|             | Value     |
-| :---        | :---      |
-| Type        | Float     |
-| Required    | No        |
-| Default     | `17`      |
+````sass
+image {
+    /* Load image from bundle */
+    image-bundle: "Profile@1x";
 
+    /* Load image from file */
+    image-file: "Profile@2x.png"
 
+    /* Renders image as a template with the given color */
+    tint-color: #fff;
+}
+````
 
-###`font-weight`
+##UILabel
 
-Sets the font weight to use for the button title
+Creates a `UILabel` in the view hierarchy.
 
-|              | Value                                                                             |
-| :---         | :---                                                                              |
-| Type         | Font Weight                                                                       |
-| Required     | No                                                                                |
-| Default      | `regular`                                                                         |
-| Valid values | `ultra-light`, `thin`, `light`, `regular`, `medium`, `semi-bold`, `bold`, `heavy` |
+````sass
+label {
+    adjusts-font-size-to-fit-width;
+    font-size: 15;
+    font-weight: normal;
+    lines: 5;
+    minimum-scale-factor: 5.0;
+    text: "Hello World";
+    text-color: #f00;
+    text-alignment: center;
+}
+````
+##UIScrollView
 
+Creates a `UIScrollView` in the view hierarchy.
 
+````sass
+scroll {
+    bounces;
+    scroll-enabled;
+    !paging-enabled;
+    !shows-horizontal-scroll-indicator;
+    shows-vertical-scroll-indicator;
+    content-width: 100%;
+    content-height: 500;
+}
+````
 
-###`image-bundle`
+##UISlider
 
-Sets the `UIImage` to load from the main bundle for the button image.
+Creates a `UISlider` in the view hierarchy.
 
-|             | Value     |
-| :---        | :---      |
-| Type        | String    |
-| Required    | No        |
+````sass
+slider {
+    continuous;
+    minimum-value: 1;
+    maximum-value: 100;
+    value: 50;
+    thumb-image: "SliderThumb@2x";
+    minimum-track-image: "MinimumTrack@2x";
+    maximum-track-image: "MaximumTrack@2x";
+}
+````
 
+##UITableView
 
+Creates a `UITableView` in the view hierarchy.
 
-###`tint-color`
+````sass
+table {
+    !bounces;
+    scroll-enabled;
+}
+````
 
-Sets the tint color for the button image.  If this value is set, then the image is rendered as a template.
+##UITextField
 
-|             | Value     |
-| :---        | :---      |
-| Type        | Hex Color |
-| Required    | No        |
+Creates a `UITextField` in the view hierarchy.
 
-
-
-###`image-edge-insets`
-
-Sets the insets for the image.
-
-|             | Value          |
-| :---        | :---           |
-| Type        | `UIEdgeInsets` |
-| Required    | No             |
-| Default     | `0 0 0 0`      |
-
-
-
-###`title`
-
-Sets the title text for the button.
-
-|             | Value     |
-| :---        | :---      |
-| Type        | String    |
-| Required    | No        |
-
-
-
-###`title-color`
-
-Sets the text color for the button title.
-
-|             | Value     |
-| :---        | :---      |
-| Type        | Hex Color |
-| Required    | No        |
-
-
-
-###`title-edge-insets`
-
-Sets the text color for the button title.
-
-|             | Value     |
-| :---        | :---      |
-| Type        | Hex Color |
-| Required    | No        |
-
-
-
-###`text-alignment`
-
-Sets the text alignment of the button title.
-
-|              | Value                                             |
-| :---         | :---                                              |
-| Type         | 'NSTextAlignment'                                 |
-| Required     | No                                                |
-| Default      | `center`                                          |
-| Valid values | `left`, `center`, `right`, `justified`, `natural` |
-
-
-
-###`on-touch`
-
-Sets the Objective C selector to call when the button is touched.
-
-|             | Value     |
-| :---        | :---      |
-| Type        | String    |
-| Required    | No        |
+````sass
+text-field {
+    auto-capitalization: words;
+    auto-correction;
+    font-size: 15;
+    font-weight: normal;
+    keyboard-type: default;
+    placeholder: "Enter your name";
+    return-key: done;
+    !secure-text-entry;
+    text: "John Appleseed";
+}
+````
