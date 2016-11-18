@@ -45,3 +45,28 @@ button {
 	}
 }
 ````
+
+###String Values
+
+Strings can be unquoted, or quoted using single or double quotes.
+
+````sass
+button {
+	title:     Hello World    ;	    /* Whitespace is trimmed   */
+	title: "   Hello World   ";		/* Whitespace is preserved */
+}
+````
+
+###Boolean Values
+
+Boolean values can be set explicitly, or shortcuts are provided to simplify layout files.
+
+````sass
+view {
+	user-interaction-enabled: true;			/* Enable user interaction */
+	user-interaction-enabled: false;		/* Disable user interaction */
+	user-interaction-enabled;				/* Defaults to true */
+	!user-interaction-enabled;				/* Bang operator sets value to false */
+}
+````
+
